@@ -1,0 +1,81 @@
+services:
+  client:
+    build:
+      context: ./client_app
+    image: todo-client
+    ports:
+      - "8080:80"
+
+  todo-api:
+    build:
+      context: ./todo_api
+    image: todo-api
+    environment:
+      - PORT=8081
+      - DB_FILE_PATH=/data/db.json
+      - IDENTITY_PROVIDER_SECRET_FILE=/run/secrets/public-key
+    ports:
+      - "8081:8081"
+    volumes:
+      - todo_data:/data
+    secrets:
+      - public-key
+
+  identity-provider:
+    build:
+      context: ./identity-provider/idp
+    image: todo-identity-provider
+    ports:
+      - "8090:8090"
+    environment:
+      - PORT=8090
+      - RSA_PRIVATE_KEY_PATH=/run/secrets/private-key
+      - RSA_PUBLIC_KEY_PATH=/run/secrets/public-key
+      - CORS_ORIGIN=http://localhost:8080
+      - DB_JDBC_STRING=jdbc:postgresql://postgres:5432/${POSTGRES_DB}
+      - DB_USER=${POSTGRES_USER}
+      - DB_PASSWORD=${POSTGRES_PASSWORD}
+    secrets:
+      - private-key
+      - public-key
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:17-alpine3.22
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - idp_postgres_data:/var/lib/postgresql/data
+      - ./identity-provider/idp/init:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  pgadmin:
+    image: dpage/pgadmin4
+    profiles:
+      - tools
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD}
+    ports:
+      - "5050:80"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  idp_postgres_data:
+  todo_data:
+
+secrets:
+  private-key:
+    file: ./identity-provider/keys/private-key.pem
+  public-key:
+    file: ./identity-provider/keys/public-key.pem

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <link
+    rel="stylesheet"
+    href="/vendor/bootstrap/css/bootstrap.min.css"
+  />
+  <script defer src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css"/>
+
+  <link rel="stylesheet" href="/styles/todo.css"/>
+
+  <script defer type="module" src="/js/todo-login.js"></script>
+  <title>Login</title>
+</head>
+
+<body class="d-flex justify-content-center align-items-center vh-100 bg-light">
+<div style="min-width: 320px; max-width: 400px; width: 100%;">
+  <h2 class="text-center mb-4">Login</h2>
+
+  <div
+    id="loginError"
+    class="alert alert-danger d-none"
+    role="alert"
+  ></div>
+
+  <form id="loginForm">
+    <div class="mb-3">
+      <label for="email" class="form-label">E-Mail</label>
+      <input
+        type="email"
+        class="form-control"
+        id="email"
+        autocomplete="email"
+        required
+      />
+    </div>
+
+    <div class="mb-4">
+      <label for="password" class="form-label">Passwort</label>
+      <input
+        type="password"
+        class="form-control"
+        id="password"
+        autocomplete="current-password"
+        required
+      />
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100">
+      Anmelden
+    </button>
+  </form>
+
+  <p class="text-center mt-3 mb-0">
+    Noch kein Konto?
+    <a href="/register.html">Registrieren</a>
+  </p>
+</div>
+</body>
+</html>

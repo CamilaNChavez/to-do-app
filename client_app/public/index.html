@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <link
+    rel="stylesheet"
+    href="/vendor/bootstrap/css/bootstrap.min.css"
+  />
+  <script defer src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css"/>
+
+  <link rel="stylesheet" href="/styles/todo.css"/>
+
+  <script defer type="module" src="/js/todo-start.js"></script>
+  <title>My First To-Do App</title>
+</head>
+
+<body class="bg-light">
+<h6 class="message-container"></h6>
+<div class="container py-5">
+
+  <div class="text-lg-end">
+    <button class="btn-logout btn btn-primary">Log out</button>
+  </div>
+
+  <!-- Header -->
+  <div class="text-center mb-4">
+    <h1 class="display-4 text-primary">To-Do App</h1>
+    <p class="text-muted">Keep track of your tasks efficiently</p>
+  </div>
+
+  <section class="d-flex justify-content-center flex-column gap-3 align-items-center">
+    <button class="btn-new-todo btn btn-primary">Add To-Do</button>
+    <div class="todo-table-container w-100">
+      <!-- This will be filled dynamically via javascript-->
+    </div>
+  </section>
+</div>
+</body>
+</html>

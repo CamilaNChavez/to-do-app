@@ -1,0 +1,39 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Node.js
+**/node_modules/
+
+# TypeScript / build output
+**/build/
+**/dist/
+**/tsconfig.tsbuildinfo
+
+# Gradle
+**/.gradle/
+
+# Vert.x
+**/.vertx/
+
+# Local application data
+**/db.json
+*.db
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Private RSA key
+identity-provider/keys/*.pem
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
