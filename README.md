@@ -194,7 +194,7 @@ von Docker gebaut oder entwickelt werden sollen.
 ## 1. Repository klonen
 
 ```bash
-git clone <GITHUB-REPOSITORY-URL>
+git clone https://github.com/CamilaNChavez/to-do-app.git
 cd to-do-app
 ```
 
@@ -367,9 +367,14 @@ Ein Benutzer kann dadurch ausschließlich seine eigenen To-Dos:
 Folgende Daten werden nicht im Repository gespeichert:
 
 - privater RSA-Schlüssel
+- öffentlicher RSA-Schlüssel des lokal erzeugten Schlüsselpaars
 - `.env`
 - Datenbankpasswörter
 - lokale Laufzeitdaten
+
+Der öffentliche RSA-Schlüssel ist nicht geheim, wird in diesem Projekt jedoch
+gemeinsam mit dem privaten Schlüssel lokal erzeugt und daher ebenfalls nicht
+versioniert.
 
 ### Dependencies
 
