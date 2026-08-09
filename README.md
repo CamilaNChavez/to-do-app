@@ -34,17 +34,17 @@ und um weitere Funktionen sowie Sicherheitsverbesserungen ergänzt.
 
 ## Screenshots
 
+### To-Do-Dashboard
+
+![To-Do-Dashboard](docs/images/dashboard.png)
+
 ### Login
 
-<!-- Screenshot später ergänzen -->
+![Login](docs/images/login.png)
 
 ### Registrierung
 
-<!-- Screenshot später ergänzen -->
-
-### To-Do-Dashboard
-
-<!-- Screenshot später ergänzen -->
+![Registrierung](docs/images/registration.png)
 
 ---
 

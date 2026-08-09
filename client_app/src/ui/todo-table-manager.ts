@@ -19,46 +19,47 @@ export class TodoTableManager {
   private order: TodoOrder = new TodoOrder();
 
   private static template = `
-      <div class="d-flex align-items-end gap-3 mb-3">
-        <div class="me-2">
-          <label for="title-filter" class="form-label m-auto">Title</label>
-          <input type="text" id="title-filter" class="form-control" placeholder="Search To-Do...">
-        </div>
-        <div class="me-1">
-          <label for="status-filter" class="form-label m-auto">Status</label>
-          <select id="status-filter" class="form-select">
-            <option value="all">All</option>
-            <option value="open">Open</option>
-            <option value="done">Done</option>
-          </select>
-        </div>
-        <button id="filter-btn" class="btn btn-primary">Apply Filter</button>
+    <div class="d-flex align-items-end gap-3 mb-3">
+      <div class="me-2">
+        <label for="title-filter" class="form-label m-auto">Titel</label>
+        <input type="text" id="title-filter" class="form-control" placeholder="To-Do suchen...">
       </div>
-      <table class="table table-striped table-hover">
-        <thead>
-        <tr>
-          <th class="th-status">
-            Status
-            <i class="fa fa-fw fa-sort"></i>
-          </th>
-          <th class="th-title">
-            Title
-            <i class="fa fa-fw fa-sort"></i>
-          </th>
-          <th>Description</th>
-          <th class="th-createdAt">
-            CreatedAt
-            <i class="fa fa-fw fa-sort"></i>
-          </th>
-          <th class="th-dueDate">
-            DueDate
-            <i class="fa fa-fw fa-sort"></i>
-          </th>
-          <th>Actions</th>
-        </tr>
-        </thead>
-        <tbody></tbody>
-      </table>
+      <div class="me-1">
+        <label for="status-filter" class="form-label m-auto">Status</label>
+        <select id="status-filter" class="form-select">
+          <option value="all">Alle</option>
+          <option value="open">Offen</option>
+          <option value="done">Erledigt</option>
+        </select>
+      </div>
+      <button id="filter-btn" class="btn btn-primary">Filter anwenden</button>
+    </div>
+
+    <table class="table table-striped table-hover">
+      <thead>
+      <tr>
+        <th class="th-status">
+          Status
+          <i class="fa fa-fw fa-sort"></i>
+        </th>
+        <th class="th-title">
+          Titel
+          <i class="fa fa-fw fa-sort"></i>
+        </th>
+        <th>Beschreibung</th>
+        <th class="th-createdAt">
+          Erstellt am
+          <i class="fa fa-fw fa-sort"></i>
+        </th>
+        <th class="th-dueDate">
+          Fällig am
+          <i class="fa fa-fw fa-sort"></i>
+        </th>
+        <th>Aktionen</th>
+      </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
   `;
 
   /**

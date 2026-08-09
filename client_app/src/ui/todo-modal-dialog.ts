@@ -10,35 +10,70 @@ export class TodoModalDialog {
   <div class="modal fade" tabindex="-1" role="dialog" aria-labelledby="modalTitle">
     <div class="modal-dialog" role="document">
       <div class="modal-content">
+
         <div class="modal-header">
-          <h5 class="modal-title" id="modalTitle">Todo</h5>
+          <h5 class="modal-title" id="modalTitle">To-Do</h5>
         </div>
+
         <div class="modal-body">
           <div class="modal-body">
             <div class="input-group flex-column">
+
               <div>
-                <label for="todo-title">Title*</label>
-                <input id="todo-title" type="text" class="form-control mb-2" aria-label="Todo Name Input">
+                <label for="todo-title">Titel*</label>
+                <input
+                  id="todo-title"
+                  type="text"
+                  class="form-control mb-2"
+                  aria-label="To-Do Titel"
+                >
               </div>
+
               <div>
-                <label for="todo-description">Description (optional)</label>
-                <input id="todo-description" type="text" class="form-control mb-2" aria-label="Todo description Input">
+                <label for="todo-description">Beschreibung (optional)</label>
+                <input
+                  id="todo-description"
+                  type="text"
+                  class="form-control mb-2"
+                  aria-label="To-Do Beschreibung"
+                >
               </div>
+
               <div>
-                <label for="todo-dueDate">Due date (optional)</label>
-                <input id="todo-dueDate" type="date" class="form-control mb-2" aria-label="Todo due Date Input">
+                <label for="todo-dueDate">Fällig am (optional)</label>
+                <input
+                  id="todo-dueDate"
+                  type="date"
+                  class="form-control mb-2"
+                  aria-label="Fälligkeitsdatum"
+                >
               </div>
+
             </div>
           </div>
         </div>
+
         <div class="modal-footer">
-          <button type="button" class="dialog-close btn btn-secondary" data-dismiss="modal">Close</button>
-          <button type="button" class="dialog-submit btn btn-primary">Save</button>
+          <button
+            type="button"
+            class="dialog-close btn btn-secondary"
+            data-dismiss="modal"
+          >
+            Schließen
+          </button>
+
+          <button
+            type="button"
+            class="dialog-submit btn btn-primary"
+          >
+            Speichern
+          </button>
         </div>
+
       </div>
     </div>
   </div>
-  `
+  `;
 
   private constructor(
     private dialog: HTMLDivElement,
