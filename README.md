@@ -556,40 +556,19 @@ Teampartnerin umgesetzt.
 
 ---
 
-## Erweiterungen für die Portfolio-Version
+## Weiterentwicklung
 
-Nach Abschluss des Hochschulprojekts habe ich den Semesterstand
-eigenständig weiter überarbeitet.
+Nach Abschluss des Hochschulprojekts habe ich die Anwendung eigenständig
+technisch überarbeitet und für mein Portfolio weiterentwickelt.
 
-Dabei wurden unter anderem folgende Änderungen vorgenommen:
+Dabei wurden unter anderem folgende Verbesserungen umgesetzt:
 
-- Projektstruktur bereinigt
-- nicht benötigte Übungsbestandteile entfernt
-- neuen privaten RSA-Schlüssel erzeugt
-- Secrets aus dem Repository entfernt
-- reproduzierbaren Docker-Build für den Identity Provider eingerichtet
-- PostgreSQL-Healthcheck ergänzt
-- Startreihenfolge der Container verbessert
-- persistentes Docker-Volume für To-Dos eingerichtet
-- JWT-Fehlerbehandlung korrigiert (`401` statt `500`)
-- CORS-Middleware korrigiert
-- Memory-Stress-Test standardmäßig deaktiviert
-- öffentlichen Registrierungsablauf ergänzt
-- Register-Seite im Frontend erstellt
-- doppeltes Passwort-Hashing korrigiert
-- Benutzer-Update in der Datenbank korrigiert
-- Registrierungsdaten validiert
-- `400`, `409` und `500` sauber unterschieden
-- Fehlerantworten als JSON vereinheitlicht
-- Datenbankabfragen für nicht vorhandene Benutzer korrigiert
-- To-Dos einem Benutzer zugeordnet
-- Zugriff auf fremde To-Dos verhindert
-- Identity-Provider-Startlogik verbessert
-- Graceful Shutdown des Identity Providers verbessert
-- produktive npm-Sicherheitslücken behoben
-- Frontend-Build von vollständigem `node_modules` auf benötigte Assets reduziert
-- lokale Zugangsdaten in `.env` ausgelagert
-- Dokumentation für die Portfolio-Version überarbeitet
+- Benutzerregistrierung und benutzerbezogene Autorisierung der To-Dos
+- Überarbeitung der JWT-Authentifizierung und Fehlerbehandlung
+- Korrektur und Absicherung der Passwortverarbeitung
+- persistente Speicherung über Docker Volumes
+- reproduzierbarer Docker-Build und saubere Verwaltung von Konfiguration und Secrets
+- Aktualisierung von Abhängigkeiten sowie Überarbeitung von Build und Dokumentation
 
 ---
 
@@ -601,13 +580,3 @@ Zusätzliche technische Informationen:
 - [`docs/security.md`](docs/security.md)
 - [`todo_api/docs/api.md`](todo_api/docs/api.md)
 
----
-
-# Hinweis zur Veröffentlichung
-
-Dieses Repository basiert teilweise auf einer für das Hochschulmodul
-bereitgestellten Projektgrundlage.
-
-Vor einer öffentlichen Veröffentlichung sollte daher geprüft werden,
-unter welcher Lizenz bzw. mit welcher Freigabe die ursprüngliche
-Ausgangsbasis weiterveröffentlicht werden darf.
