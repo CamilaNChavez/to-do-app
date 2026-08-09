@@ -8,9 +8,6 @@ Als Ausgangsbasis wurde vom Lehrteam eine bereits implementierte To-Do-Anwendung
 bereitgestellt, die während des Semesters im Zweierteam analysiert, containerisiert
 und zu einer verteilten Anwendung weiterentwickelt wurde.
 
-Anschließend habe ich den Semesterstand für mein Portfolio technisch überarbeitet
-und um weitere Funktionen sowie Sicherheitsverbesserungen ergänzt.
-
 ---
 
 ## Funktionen
@@ -559,7 +556,7 @@ Teampartnerin umgesetzt.
 ## Weiterentwicklung
 
 Nach Abschluss des Hochschulprojekts habe ich die Anwendung eigenständig
-technisch überarbeitet und für mein Portfolio weiterentwickelt.
+technisch überarbeitet und weiterentwickelt.
 
 Dabei wurden unter anderem folgende Verbesserungen umgesetzt:
 
